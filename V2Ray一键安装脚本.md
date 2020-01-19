@@ -254,19 +254,3 @@ V2Ray：[ https://www.v2ray.com/](https://www.v2ray.com/)
 
 请勿违反国家法律法规，否则后果自负！
 使用一键脚本并不会害了你，并且会让你节省大量的时间，工具从来都是为了更快的解决问题。
-
-![img](https://camo.githubusercontent.com/248fcd8fd9aa3c5e391fa00a3000bc6fad86dd2c/68747470733a2f2f616666706173732e636f6d2f67613f67613d76327261792664743d6769746875622e77696b692e312664723d26756c3d7a682d434e2673643d32342d6269742673723d2676703d267a3d3026646c3d2f6769746875622f31)
-
-[返回主页](https://github.com/233boy/v2ray/wiki)
-
-###  Pages 5
-
-
-
-- **Home**
-- **V2RayN使用教程**
-- **V2Ray一键安装脚本**
-- **V2Ray搭建详细图文教程**
-- **使用Cloudflare中转V2Ray流量**
-
-##### Clone this wiki locally
