@@ -1,7 +1,3 @@
-# V2Ray搭建详细图文教程
-
-
-
 233boy edited this page on 10 Nov 2019 · [23 revisions](https://github.com/233boy/v2ray/wiki/V2Ray搭建详细图文教程/_history)
 
 搭建 V2Ray 看这篇文章就够了！这是完完全全为小白准备的 V2Ray 搭建教程，详细的图文教程确保你可以百分百成功搭建 V2Ray 使用。
